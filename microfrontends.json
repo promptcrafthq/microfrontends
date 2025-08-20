@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/microfrontends.json",
+  "applications": {
+    "deez-nutz": {
+      "development": {
+        "fallback": "deez-nutz-umber.vercel.app"
+      }
+    }
+  }
+}

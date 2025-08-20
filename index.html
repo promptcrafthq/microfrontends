@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI OS | Vercel Microfrontends</title>
+  <script id="vercel-microfrontends" type="application/json">
+    {
+      "$schema": "https://openapi.vercel.sh/microfrontends.json",
+      "applications": {
+        "deez-nutz": {
+          "development": {
+            "fallback": "deez-nutz-umber.vercel.app"
+          }
+        }
+      }
+    }
+  </script>
+  <script>
+    window.__VERCEL_MICROFRONTENDS = JSON.parse(
+      document.getElementById('vercel-microfrontends').textContent
+    );
+  </script>
+</head>
+<body>
+  <h1>Welcome to AI OS</h1>
+  <p>Your Vercel + microfrontends deploy is live.</p>
+</body>
+</html>
